@@ -1,0 +1,174 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main{
+    width: 1500px;
+    height: 1500px;
+}
+.header{
+    display: flex;
+    width: 1500px;
+    height: 600px;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+.head1{
+    width: 900px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    background: #ff0000;
+    background: linear-gradient(90deg, rgba(255, 0, 0, 1) 0%, rgba(250, 0, 71, 1) 9%, rgba(246, 0, 137, 1) 18%, rgba(243, 0, 180, 1) 23%, rgba(238, 0, 255, 1) 33%, rgba(198, 20, 235, 1) 40%, rgba(139, 50, 207, 1) 50%, rgba(203, 23, 231, 1) 57%, rgba(255, 0, 251, 1) 64%, rgba(249, 71, 198, 1) 75%, rgba(245, 121, 161, 1) 83%, rgba(241, 177, 119, 1) 92%, rgba(237, 224, 83, 1) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-size: 30px;
+    position: relative;
+    left: 250px;
+    top: 40px;
+}
+.headborder1{
+    position: relative;
+    left:300px;
+    top: 50px;
+    width: 820px;
+    border: lightcyan 4px solid;
+}
+.headkartinki{
+    width: 1400px;
+    height: 600px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.headkartinki img{
+    width: 300px;
+    height: 300px;
+    margin: 40px;
+    margin-top: 70px;
+    color: azure;
+}
+.center1 {
+    width: 1100px;
+    max-width: 100%;
+    height: 800px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Рамка */
+.frame {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+
+    border: 3px solid black;
+
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Картинка */
+.picture {
+    position: absolute;
+
+    width: 500px;
+    height: 500px;
+
+    object-fit: contain;
+    z-index: 2;
+
+    animation: move 8s ease-in-out forwards;
+}
+
+/* Текст */
+.word {
+    font-size: 38px;
+    font-family: cursive;
+    font-weight: bold;
+    color: darkred;
+    opacity: 0;
+}
+
+.word1 {
+    animation: show 0.8s 2s forwards;
+}
+
+.word2 {
+    animation: show 0.8s 4s forwards;
+}
+
+.word3 {
+    animation: show 0.8s 6s forwards;
+}
+
+.word4 {
+    animation: show 0.8s 8s forwards;
+}
+
+/* Движение по квадрату */
+@keyframes move {
+
+    0% {
+        left: 0;
+        top: 0;
+    }
+
+    25% {
+        left: calc(100% - 500px);
+        top: 0;
+    }
+
+    50% {
+        left: calc(100% - 500px);
+        top: calc(100% - 500px);
+    }
+
+    75% {
+        left: 0;
+        top: calc(100% - 500px);
+    }
+
+    100% {
+        left: 0;
+        top: 0;
+        opacity: 0;
+    }
+}
+
+/* Появление текста */
+@keyframes show {
+
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+.niz{
+    width:910px ;
+    height: 700px;
+    font-size: 25px;
+    color: deeppink;
+    background-repeat: no-repeat;
+    margin-left: 100px;
+}
+footer img{
+  width: 600px;
+  height: 600px;
+  margin-left: 100px;
+}
